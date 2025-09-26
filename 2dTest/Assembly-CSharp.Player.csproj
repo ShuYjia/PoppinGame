@@ -78,6 +78,7 @@
     <Compile Include="Assets\Scripts\Trap\WaypointFollower.cs" />
     <Compile Include="Assets\Scripts\Audio\AudioManager.cs" />
     <Compile Include="Assets\Scripts\Player\HurtAnimation.cs" />
+    <Compile Include="Assets\Scripts\Utilities\ParallaxManager.cs" />
     <Compile Include="Assets\Scripts\Trap\Rotate.cs" />
     <Compile Include="Assets\Scripts\Enemy\EnemyPhysicsCheck.cs" />
     <Compile Include="Assets\Settings\InputSystem\PlayerInputControl.cs" />

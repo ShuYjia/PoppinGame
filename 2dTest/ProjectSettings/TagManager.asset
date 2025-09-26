@@ -5,6 +5,15 @@ TagManager:
   serializedVersion: 2
   tags:
   - Bounds
+  - background1
+  - background2
+  - background3
+  - background4
+  - background5
+  - background6
+  - background7
+  - background8
+  - Camera
   layers:
   - Default
   - TransparentFX
@@ -39,6 +48,9 @@ TagManager:
   - 
   - 
   m_SortingLayers:
+  - name: BackgoundFinal
+    uniqueID: 481270719
+    locked: 0
   - name: Back
     uniqueID: 1279957571
     locked: 0
